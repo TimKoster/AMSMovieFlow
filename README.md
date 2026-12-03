@@ -1,5 +1,5 @@
 # Purpose
-Automatically run analysis on [Amsterdam Modeling Suite](https://www.scm.com/amsterdam-modeling-suite/) xyz movies using formatted input files and [SLURM](https://github.com/schedmd/slurm). Any engine is supported, but simple energy data scraping has only been developed for ADF and BAND engines, and EDA data scraping only for the BAND engine.
+Automatically run analysis on [Amsterdam Modeling Suite](https://www.scm.com/amsterdam-modeling-suite/) xyz movies using formatted input files and [SLURM](https://github.com/schedmd/slurm). Any engine is supported, but simple energy data scraping has only been developed for ADF and BAND engines, and EDA data scraping only for the BAND engine. Supports [SmartQueue!]<https://github.com/TimKoster/SmartQueue>
 
 This is not clean, and the code is not great. I needed to efficiently calculate tons of data, and getting the script working as fast as possible was always the priority. 
 
@@ -22,6 +22,8 @@ When properly configured, can automatically run a job on an ams.amv collection o
 
 ### Parallel SLURM running
 You can either run every calculation of an ams.amv sequentially, or split them into seperate jobs and submit them all simultaneously (by setting parall_slurm_execution to true). Data is gathered either at the end for the sequential jobs, or after every job for the parallel running mode. There are no safeties for the parallel running mode, but what are the odds that multiple jobs finish at once? You can always resubmit the master job with only_regenerate_results set to true. 
+
+Supports [SmartQueue!](https://github.com/TimKoster/SmartQueue) If called through sqbatch, child-jobs will inherit the partition so you can control how many runners you want to dedicate to this
 
 ### Installation
 1. Download/clone the repository
