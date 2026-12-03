@@ -1,5 +1,5 @@
 # Purpose
-Automatically run analysis on [Amsterdam Modeling Suite](https://www.scm.com/amsterdam-modeling-suite/) xyz movies using formatted input files and [SLURM](https://github.com/schedmd/slurm). Any engine is supported, but simple energy data scraping has only been developed for ADF and BAND engines, and EDA data scraping only for the BAND engine. Supports [SmartQueue!]<https://github.com/TimKoster/SmartQueue>
+Automatically run analysis on [Amsterdam Modeling Suite](https://www.scm.com/amsterdam-modeling-suite/) xyz movies using formatted input files and [SLURM](https://github.com/schedmd/slurm). Any engine is supported, but simple energy data scraping has only been developed for ADF and BAND engines, and EDA data scraping only for the BAND engine. Supports [SmartQueue!](https://github.com/TimKoster/SmartQueue)
 
 This is not clean, and the code is not great. I needed to efficiently calculate tons of data, and getting the script working as fast as possible was always the priority. 
 
